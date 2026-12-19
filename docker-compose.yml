@@ -1142,6 +1142,7 @@ services:
       AGW_LLM_TAGS: ${AGW_LLM_TAGS:-}
       AGW_LLM_SAMPLING: ${AGW_LLM_SAMPLING:-}
       AGW_LLM_SELF_HOSTED: ${AGW_LLM_SELF_HOSTED:-}
+      AGW_LLM_QUOTA: ${AGW_LLM_QUOTA:-}
       AGW_LLM_INSTANCE_HEADERS: ${AGW_LLM_INSTANCE_HEADERS:-}
       # Additional provider and model fields of pi as JSON objects (compat, headers, samplingParams, ...); empty means {}.
       AGW_LLM_PROVIDER_JSON: ${AGW_LLM_PROVIDER_JSON:-}
